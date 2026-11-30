@@ -1,14 +1,14 @@
 # Homebrew cask for BenchBar.app. scripts/homebrew-render.sh fills in the
 # version and the DMG's sha256; .github/workflows/homebrew-tap.yml puts the
 # result in Casks/benchbar-app.rb of github.com/askysh/homebrew-tap once a
-# signed release is published (docs/releasing.md).
+# signed release is published (maintainers/releasing.md).
 #
 # The app drives the CLI, so the cask depends on the benchbar formula. Brew
 # installs the formula first when both names are given:
 #   brew install askysh/tap/benchbar askysh/tap/benchbar-app
 cask "benchbar-app" do
-  version "0.8.3"
-  sha256 "846cdb68b2f469289a9a006e2dd0460a3df2a7852eb13cf702bee25c24ce302b"
+  version "0.9.0"
+  sha256 "e0810682ec87fd0355def7799ef9140f949d43b418233491d2855f5a9d12623a"
 
   url "https://github.com/askysh/benchbar/releases/download/v#{version}/BenchBar-#{version}.dmg"
   name "BenchBar"
