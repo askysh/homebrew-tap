@@ -10,8 +10,8 @@
 class Benchbar < Formula
   desc "Set up, run and repair local Frappe and ERPNext benches on macOS and Linux"
   homepage "https://benchbar.akashmishra.com/"
-  url "https://github.com/askysh/benchbar/releases/download/v0.9.0/benchbar-cli-0.9.0.tar.gz"
-  sha256 "842fcc9bd506bee92b2155d4ec188b297824df559ed6a6d1427b88ecbdb99725"
+  url "https://github.com/askysh/benchbar/releases/download/v0.9.1/benchbar-cli-0.9.1.tar.gz"
+  sha256 "6f4ffd5a2152e08dbc02a15e58b2248651f08ecdf5fde2dd287cf7e91fa2fe80"
   license "MIT"
 
   livecheck do
