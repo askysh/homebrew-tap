@@ -7,8 +7,8 @@
 # installs the formula first when both names are given:
 #   brew install askysh/tap/benchbar askysh/tap/benchbar-app
 cask "benchbar-app" do
-  version "0.9.0"
-  sha256 "e0810682ec87fd0355def7799ef9140f949d43b418233491d2855f5a9d12623a"
+  version "0.9.1"
+  sha256 "bcae67809a71feeb6dc62b6efa038073cb94c2e6db22e4140677cbe86bab5fc3"
 
   url "https://github.com/askysh/benchbar/releases/download/v#{version}/BenchBar-#{version}.dmg"
   name "BenchBar"
