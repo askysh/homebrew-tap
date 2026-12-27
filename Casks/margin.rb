@@ -2,8 +2,8 @@
 # and the DMG's sha256; .github/workflows/homebrew-tap.yml puts the result in
 # Casks/margin.rb of github.com/askysh/homebrew-tap once a release is published.
 cask "margin" do
-  version "0.0.15"
-  sha256 "8c4f26cd58cbe85284017ab5561cb680df46c62dbec51ee17a198502ceb274d5"
+  version "0.0.16"
+  sha256 "e65e1794d793c095306290dc6b173bde6430c80f9fb7c363fe8b42c2f80bb73d"
 
   url "https://github.com/askysh/margin/releases/download/v#{version}/Margin-#{version}.dmg"
   name "Margin"
